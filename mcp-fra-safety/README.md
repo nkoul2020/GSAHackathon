@@ -121,6 +121,7 @@ Validated against FRA Open Data Portal `wjun-6kqb` (Report 3.10 — Train Accide
 | **2025** | 322 | **331** | 331 |
 
 ---
+Note: These numbers are a point in time when verification was performed (11/23/2026). Railroads can retroactively update data
 
 ## Repository Structure
 
